@@ -1,0 +1,11 @@
+
+.hidden{
+    display: none;
+}
+.visible{
+    display: flex;
+    justify-content: space-between;
+    width: 80vw;
+    padding-left: 10vw;
+    list-style: none;
+}
